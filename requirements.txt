@@ -1,0 +1,9 @@
+streamlit==1.57.0
+pandas==3.0.2
+scikit-learn==1.8.0
+matplotlib==3.10.9
+seaborn==0.13.2
+ucimlrepo==0.0.7
+xgboost==3.2.0
+streamlit-reveal-slides==0.2.0
+numpy==2.4.3
